@@ -1,0 +1,14 @@
+# Terraform downloaded providers
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Sensitive variables
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
+crash.*.log
